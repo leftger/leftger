@@ -26,7 +26,7 @@
 
 I joined GitHub **14** years ago and have since pushed **2087** commits, opened **30** issues, submitted **328** pull requests, and earned **64** stars across **34** personal projects, with contributions to **28** public repositories.
 
-I'm currently on a **7**-day commit streak.
+I'm currently on a **0**-day commit streak.
 
 #### 🛠️ What am I working on?
 
